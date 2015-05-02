@@ -37,6 +37,7 @@ using (var writer = new System.IO.StringWriter())
 
 Provides methods to override the default HTML output by replacing only the parts needed.
 
+~~~C#
 private class CustomHtmlFormatter : CommonMark.Formatters.HtmlFormatter
 {
     public CustomHtmlFormatter(System.IO.TextWriter target, CommonMarkSettings settings)
@@ -83,3 +84,4 @@ CommonMarkSettings.Default.OutputDelegate =
     new CustomHtmlFormatter(output, settings).WriteDocument(doc);
 
 var html = CommonMarkConverter.Convert("[click **this** link](~/hello)");
+~~~

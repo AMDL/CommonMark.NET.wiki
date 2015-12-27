@@ -13,7 +13,7 @@ As the API has not yet been finalized, this page should be considered work in pr
 - `AtxHeader` renamed to `AtxHeading`
 - `HorizontalRuler` renamed to `ThematicBreak`
 - `List` superseded by `UnorderedList` and `OrderedList`
-- `SETextHeader` renamed to `SETextHeading`
+- `SETextHeader` renamed to `SetextHeading`
 
 **Notes:**
 

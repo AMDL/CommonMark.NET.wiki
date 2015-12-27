@@ -1,4 +1,4 @@
-This extension provides functionality on par with Pandoc's `fancy_lists` extension. In addition, numerous Unicode list markers are supported.
+This extension provides functionality mostly on par with Pandoc's `fancy_lists` extension. In addition, numerous Unicode list markers are supported.
 
 ## Basic unordered list styles
 
@@ -26,6 +26,8 @@ These styles may be toggled via the `FancyListsSettings.Features` property.
 **Notes:**
 
 1. CommonMark numeric lists are rendered as `decimal` if `OrderedHashes` is enabled.
+1. If dots are used as delimiters, uppercase markers will require at least two spaces after the dot.
+1. If parentheses are used as delimiters, only single letters will be recognized as Latin list markers, and at most three letters will be recognized as Roman list markers.
 
 ## Extended numeric list styles
 
@@ -81,5 +83,5 @@ These styles may be toggled via the `FancyListsSettings.AdditiveListStyles` prop
 
 **Notes:**
 
-1. If dots are used as delimiters, at least two spaces after the dot are required.
+1. If dots are used as delimiters, at least two spaces after the dot will be required.
 1. If parentheses are used as delimiters, only single letters will be recognized as markers.

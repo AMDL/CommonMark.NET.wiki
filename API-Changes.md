@@ -23,12 +23,12 @@ As the API has not yet been finalized, this page should be considered work in pr
 ## CommonMarkSettings
 
 - `OutputDelegate` obsoleted
-- `RenderSoftLineBreaksAsLineBreaks` obsoleted by [[Hard Line Breaks]]
+- `RenderSoftLineBreaksAsLineBreaks` superseded by [[Hard Line Breaks]]
 - `AdditionalFeatures` obsoleted
 
 **Notes:**
 
-1. `CommonMarkAdditionalFeatures.Strikethrough` is obsoleted by [[Strikeout]].
+1. `CommonMarkAdditionalFeatures.Strikethrough` is superseded by [[Strikeout]].
 
 ## InlineTag
 

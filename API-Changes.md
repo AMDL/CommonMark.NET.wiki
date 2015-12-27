@@ -38,3 +38,4 @@ As the API has not yet been finalized, this page should be considered work in pr
 ## OutputFormat
 
 - `CustomDelegate` obsoleted
+- `SyntaxTree` renamed to `TextSyntaxTree`

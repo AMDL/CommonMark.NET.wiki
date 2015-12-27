@@ -23,7 +23,7 @@ As the API has not yet been finalized, this page should be considered work in pr
 ## CommonMarkSettings
 
 - `OutputDelegate` obsoleted
-- `RenderSoftLineBreaksAsLineBreaks` obsoleted
+- `RenderSoftLineBreaksAsLineBreaks` obsoleted by [[Hard Line Breaks]]
 - `AdditionalFeatures` obsoleted
 
 **Notes:**

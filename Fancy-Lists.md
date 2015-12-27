@@ -60,6 +60,19 @@ These styles may be toggled via the `FancyListsSettings.NumericListStyles` prope
 
 These styles may be toggled via the `FancyListsSettings.AlphaListStyles` property.
 
+- `lower-greek`
+- `lower-russian`
+- `upper-russian`
+- `hiragana`
+- `katakana`
+- `cjk-earthly-branch`
+- `cjk-heavenly-stem`
+
+**Notes:**
+
+1. CJK styles require at least one space after the comma.
+1. Hiragana and Katakana are according to the W3C specification, i.e. base 46 ordinals. This is different from most browsers' behavior.
+
 ## Extended alphabetical additive list styles
 
 These styles may be toggled via the `FancyListsSettings.AdditiveListStyles` property.

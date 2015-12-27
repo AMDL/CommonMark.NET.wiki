@@ -7,6 +7,7 @@ As the API has not yet been finalized, this page should be considered work in pr
 - `HeaderLevel` superseded by `Heading.Level`
 - `ListData` superseded by `UnorderedList` and `OrderedList`
 - `ReferenceMap` superseded by `Document.ReferenceMap`
+- `Custom` added
 
 ## BlockTag
 
@@ -14,6 +15,7 @@ As the API has not yet been finalized, this page should be considered work in pr
 - `HorizontalRuler` renamed to `ThematicBreak`
 - `List` superseded by `UnorderedList` and `OrderedList`
 - `SETextHeader` renamed to `SetextHeading`
+- `Custom` added
 
 **Notes:**
 
@@ -30,10 +32,15 @@ As the API has not yet been finalized, this page should be considered work in pr
 
 1. `CommonMarkAdditionalFeatures.Strikethrough` is superseded by [[Strikeout]].
 
+## Inline
+
+- `Custom` added
+
 ## InlineTag
 
 - `Emphasis` rename TBD
 - `Strong` rename TBD
+- `Custom` added
 
 ## OutputFormat
 

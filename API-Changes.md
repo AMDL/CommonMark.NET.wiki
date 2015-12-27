@@ -26,6 +26,10 @@ As the API has not yet been finalized, this page should be considered work in pr
 - `RenderSoftLineBreaksAsLineBreaks` obsoleted
 - `AdditionalFeatures` obsoleted
 
+**Notes:**
+
+1. `CommonMarkAdditionalFeatures.Strikethrough` is obsoleted by [[Strikeout]].
+
 ## InlineTag
 
 - `Emphasis` rename TBD

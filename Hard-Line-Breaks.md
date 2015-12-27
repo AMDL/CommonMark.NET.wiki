@@ -1,0 +1,1 @@
+This extension obsoletes `CommonMarkSettings.RenderSoftLineBreaksAsLineBreaks` with no change in behavior.

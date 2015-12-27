@@ -15,6 +15,10 @@ As the API has not yet been finalized, this page should be considered work in pr
 - `List` superseded by `UnorderedList` and `OrderedList`
 - `SETextHeader` renamed to `SETextHeading`
 
+**Notes:**
+
+1. `•` is no longer recognized as an unordered list marker.
+   This behavior requires [[Fancy Lists]] registered with `FancyListsFeatures.Bullets` enabled.
 
 ## CommonMarkSettings
 

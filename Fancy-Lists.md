@@ -2,6 +2,8 @@ This extension provides functionality on par with Pandoc's `fancy_lists` extensi
 
 ## Basic unordered list styles
 
+These features may be turned on/off independently via the `FancyListsSettings.Features` property.
+
 - `disc` -- `●`
 - `circle` -- `◦`
 - `square` -- `▪`
@@ -13,7 +15,7 @@ This extension provides functionality on par with Pandoc's `fancy_lists` extensi
 
 ## Basic ordered list styles
 
-These features may be turned on/off independently in the `FancyListsSettings.Features` property.
+These features may be turned on/off independently via the `FancyListsSettings.Features` property.
 
 - `decimal` -- ASCII decimal digits
 - `lower-roman` -- lowercase Roman numerals
@@ -24,3 +26,15 @@ These features may be turned on/off independently in the `FancyListsSettings.Fea
 **Notes:**
 
 1. CommonMark numeric lists are rendered as `decimal` if `OrderedHashes` is enabled.
+
+## Extended numeric list styles
+
+These features may be turned on/off independently via the `FancyListsSettings.NumericListStyles` property.
+
+## Extended alphabetical multiplicative list styles
+
+These features may be turned on/off independently via the `FancyListsSettings.AlphaListStyles` property.
+
+## Extended alphabetical additive list styles
+
+These features may be turned on/off independently via the `FancyListsSettings.AdditiveListStyles` property.

@@ -15,11 +15,11 @@ This extension provides functionality on par with Pandoc's `fancy_lists` extensi
 
 These features may be turned on/off independently in the `FancyListsSettings.Features` property.
 
-- `decimal`
-- `lower-roman`
-- `upper-roman`
-- `lower-latin`
-- `upper-latin`
+- `decimal` -- ASCII decimal digits
+- `lower-roman` -- lowercase Roman numerals
+- `upper-roman` -- uppercase Roman numerals
+- `lower-latin` -- lowercase ASCII letters
+- `upper-latin` -- uppercase ASCII letters
 
 **Notes:**
 

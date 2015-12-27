@@ -32,6 +32,10 @@ As the API has not yet been finalized, this page should be considered work in pr
 
 1. `CommonMarkAdditionalFeatures.Strikethrough` is superseded by [[Strikeout]].
 
+## HtmlFormatter
+
+- Removed
+
 ## Inline
 
 - `Custom` added

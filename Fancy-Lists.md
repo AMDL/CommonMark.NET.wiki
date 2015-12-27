@@ -2,7 +2,7 @@ This extension provides functionality on par with Pandoc's `fancy_lists` extensi
 
 ## Basic unordered list styles
 
-These features may be turned on/off independently via the `FancyListsSettings.Features` property.
+These styles may be toggled via the `FancyListsSettings.Features` property.
 
 - `disc` -- `●`
 - `circle` -- `◦`
@@ -15,7 +15,7 @@ These features may be turned on/off independently via the `FancyListsSettings.Fe
 
 ## Basic ordered list styles
 
-These features may be turned on/off independently via the `FancyListsSettings.Features` property.
+These styles may be toggled via the `FancyListsSettings.Features` property.
 
 - `decimal` -- ASCII decimal digits
 - `lower-roman` -- lowercase Roman numerals
@@ -29,12 +29,37 @@ These features may be turned on/off independently via the `FancyListsSettings.Fe
 
 ## Extended numeric list styles
 
-These features may be turned on/off independently via the `FancyListsSettings.NumericListStyles` property.
+These styles may be toggled via the `FancyListsSettings.NumericListStyles` property.
+
+- `arabic-indic`
+- `persian`
+- `thai`
+- `cambodian`
+- `khmer`
+- `lao`
+- `myanmar`
+- `shan`
+- `devanagari`
+- `bengali`
+- `eastern-nagari`
+- `gujarati`
+- `gurmukhi`
+- `kannada`
+- `lepcha`
+- `malayalam`
+- `marathi`
+- `oriya`
+- `tamil`
+- `telugu`
+- `tibetan`
+- `mongolian`
+- `cjk-decimal`
+- `fullwidth-decimal`
 
 ## Extended alphabetical multiplicative list styles
 
-These features may be turned on/off independently via the `FancyListsSettings.AlphaListStyles` property.
+These styles may be toggled via the `FancyListsSettings.AlphaListStyles` property.
 
 ## Extended alphabetical additive list styles
 
-These features may be turned on/off independently via the `FancyListsSettings.AdditiveListStyles` property.
+These styles may be toggled via the `FancyListsSettings.AdditiveListStyles` property.

@@ -23,4 +23,4 @@ These features may be turned on/off independently in the `FancyListsSettings.Fea
 
 **Notes:**
 
-1. `decimal` style is rendered by CommonMark numeric lists if `OrderedHashes` is enabled.
+1. CommonMark numeric lists are rendered as `decimal` if `OrderedHashes` is enabled.

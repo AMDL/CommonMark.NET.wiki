@@ -76,3 +76,10 @@ These styles may be toggled via the `FancyListsSettings.AlphaListStyles` propert
 ## Extended alphabetical additive list styles
 
 These styles may be toggled via the `FancyListsSettings.AdditiveListStyles` property.
+
+- `hebrew`
+
+**Notes:**
+
+1. If dots are used as delimiters, at least two spaces after the dot are required.
+1. If parentheses are used as delimiters, only single letters will be recognized as markers.

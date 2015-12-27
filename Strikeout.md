@@ -1,0 +1,1 @@
+This extension obsoletes `CommonMarkAdditionalFeatures.Strikethrough` with no change in behavior.

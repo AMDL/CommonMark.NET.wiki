@@ -20,7 +20,7 @@ As the API has not yet been finalized, this page should be considered work in pr
 **Notes:**
 
 1. `•` is no longer recognized as an unordered list marker.
-   This behavior requires [[Fancy Lists]] registered with `FancyListsFeatures.Bullets` enabled.
+   This behavior requires [[Fancy Lists]] registered with `FancyListsFeatures.Discs` enabled.
 
 ## CommonMarkSettings
 

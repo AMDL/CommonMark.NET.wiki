@@ -1,0 +1,1 @@
+Causes all lists to be rendered loosely (or tightly, depending on the setting).

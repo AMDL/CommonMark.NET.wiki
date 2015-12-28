@@ -20,7 +20,7 @@ These styles may be toggled via the `FancyListsSettings.Features` property.
 
 **Notes:**
 
-1. CommonMark numeric lists are rendered as `type="1"` if `FancyListsFeatures.OutputTypes` is enabled.
+1. CommonMark numeric lists will be rendered as `type="1"` if `FancyListsFeatures.OutputTypes` is enabled.
 1. If dots are used as delimiters, uppercase markers will require at least two spaces after the dot.
 1. If parentheses are used as delimiters, only single letters will be recognized as Latin list markers, and at most three letters will be recognized as Roman list markers.
 

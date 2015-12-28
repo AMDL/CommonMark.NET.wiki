@@ -79,9 +79,10 @@ These styles may be toggled via the `FancyListsSettings.AdditiveListStyles` prop
 
 - `lower-armenian`
 - `upper-armenian`
+- `georgian`
 - `hebrew`
 
 **Notes:**
 
-1. If dots are used as delimiters, at least two spaces after the dot will be required.
+1. If dots are used as delimiters, at least two spaces after the dot will be required (with the exception of `lower-armenian`).
 1. If parentheses are used as delimiters, only single letters will be recognized as markers.

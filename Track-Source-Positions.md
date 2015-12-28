@@ -1,0 +1,1 @@
+This extension obsoletes `CommonMarkSettings.TrackSourcePosition` with no change in behavior.

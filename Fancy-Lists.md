@@ -4,20 +4,15 @@ This extension provides functionality mostly on par with Pandoc's `fancy_lists` 
 
 These styles may be toggled via the `FancyListsSettings.Features` property.
 
-- `disc` -- `●`
-- `circle` -- `◦`
-- `square` -- `▪`
+- `disc` -- `•`
+- `circle` -- `o`
+- `square` -- ``
 - `none` -- `∙`
-
-**Notes:**
-
-1. `•`, `o` and `` are recognized as style-less bullet list markers if `Bullets` is enabled.
 
 ## Basic ordered list styles
 
 These styles may be toggled via the `FancyListsSettings.Features` property.
 
-- `decimal` -- ASCII decimal digits
 - `lower-roman` -- lowercase Roman numerals
 - `upper-roman` -- uppercase Roman numerals
 - `lower-latin` -- lowercase ASCII letters
@@ -25,7 +20,7 @@ These styles may be toggled via the `FancyListsSettings.Features` property.
 
 **Notes:**
 
-1. CommonMark numeric lists are rendered as `decimal` if `OrderedHashes` is enabled.
+1. CommonMark numeric lists are rendered as `type="1"` if `FancyListsFeatures.OutputTypes` is enabled.
 1. If dots are used as delimiters, uppercase markers will require at least two spaces after the dot.
 1. If parentheses are used as delimiters, only single letters will be recognized as Latin list markers, and at most three letters will be recognized as Roman list markers.
 

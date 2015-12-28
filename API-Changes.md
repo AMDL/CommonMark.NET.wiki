@@ -25,6 +25,7 @@ As the API has not yet been finalized, this page should be considered work in pr
 ## CommonMarkSettings
 
 - `OutputDelegate` obsoleted
+- `TrackSourcePosition` superseded by [[Track Source Positions]]
 - `RenderSoftLineBreaksAsLineBreaks` superseded by [[Hard Line Breaks]]
 - `AdditionalFeatures` obsoleted
 

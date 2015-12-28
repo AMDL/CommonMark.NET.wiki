@@ -77,6 +77,8 @@ These styles may be toggled via the `FancyListsSettings.AlphaListStyles` propert
 
 These styles may be toggled via the `FancyListsSettings.AdditiveListStyles` property.
 
+- `lower-armenian`
+- `upper-armenian`
 - `hebrew`
 
 **Notes:**
